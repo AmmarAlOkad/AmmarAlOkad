@@ -18,7 +18,6 @@ I'm a **Java & Spring Boot Backend Developer** based in Sana’a, Yemen, with **
 
 - 🌱 Currently building scalable **RESTful APIs** and production backend systems for freelance clients.
 - 🏗️ Focused on **Clean Architecture**, **Spring Security (JWT & RBAC)**, normalized relational database design, and maintainable code.
-- 🎓 BSc in Information Technology — **Al-Razi University** (2026).
 - 📫 Reach me at **okad342@gmail.com** or connect on [LinkedIn](https://linkedin.com/in/ammar-alokad).
 
 ---
@@ -42,12 +41,8 @@ I'm a **Java & Spring Boot Backend Developer** based in Sana’a, Yemen, with **
 
 **Testing, Documentation & Tools**
 
-![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Swagger](https://img.shields.io/badge/OpenAPI%2FSwagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
