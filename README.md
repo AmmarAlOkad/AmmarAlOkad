@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Ammar 👋
 
-<!--
-**AmmarAlOkad/AmmarAlOkad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build backend applications with **Java** and **Spring Boot**.
 
-Here are some ideas to get you started:
+## Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Fieldwork Store](https://github.com/AmmarAlOkad/Fieldwork-Store) — Spring Boot ecommerce backend with Spring Security, JPA, MySQL, and Stripe.
+- [Sport Center Store](https://github.com/AmmarAlOkad/Sport-Center-Store) — Spring Boot REST API using Spring Security, JPA, MySQL, and Redis.
+- [Shipment Tracker](https://github.com/AmmarAlOkad/Shipment) — Spring Boot REST and WebSocket backend for shipment tracking.
+
+## Technologies
+
+Java · Spring Boot · Spring Web · Spring Security · Spring Data JPA · Maven
